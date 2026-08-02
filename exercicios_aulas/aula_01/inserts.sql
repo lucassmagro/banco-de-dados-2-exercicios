@@ -1,6 +1,6 @@
 -- CLIENTES
 INSERT INTO clientes (cpf, nome, origem, fone) VALUES
-('10000000001', 'Dexyter',        'Florianopolis', '10000000'),
+('10000000001', 'Dexter',        'Florianopolis', '10000000'),
 ('20000000002', 'Harry Potter',   'Blumenau',       '20000000'),
 ('30000000003', 'Hannibal',       'Joinville',      '30000000'),
 ('40000000004', 'Jon Snow',       'Winterfell',     '40000000'),

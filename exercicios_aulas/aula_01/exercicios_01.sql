@@ -51,6 +51,3 @@ WHERE NOT EXISTS (SELECT 1
                   FROM reservas r
                   WHERE r.quarto = q.numero
                     AND DATE '2019-07-29' BETWEEN r.dataent AND r.datasai);
-
-
-''
